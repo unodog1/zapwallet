@@ -1,0 +1,5 @@
+{
+  "name": "Zap Wallet",
+  "description": "A high-performance Bitcoin Lightning wallet with NWC integration and lightning-fast payments.",
+  "requestFramePermissions": []
+}
